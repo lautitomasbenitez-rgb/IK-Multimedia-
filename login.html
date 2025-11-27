@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header id="main-header">
+  <div class="logo-container">
+    <img src="img/logo.png" alt="Logo" class="logo">
+    <h1>IKMultimedia</h1>
+  </div>
+
+  <div class="header-buttons">
+    <button id="cart-btn">Carrito</button>
+    <button onclick="window.location.href='login.html'">Iniciar Sesión</button>
+  </div>
+</header>
+
+<ul id="subheader" class="subheader">
+  <li><a href="#">Productos</a></li>
+  <li><a href="#">Comunidad</a></li>
+  <li><a href="#">Soporte</a></li>
+  <li><a href="#">Promociones</a></li>
+</ul>
+
+<div class="form-container">
+    <h2>Inicio de Sesión</h2>
+
+    <p id="loginError" class="error-msg"></p>
+
+    <form id="loginForm" method="post">
+        <label>Correo</label>
+        <input type="email" id="correoLogin" required>
+
+        <label>Contraseña</label>
+        <input type="password" id="passLogin" required>
+
+        <button type="submit">Iniciar Sesión</button>
+    </form>
+
+    <p style="text-align:center; margin-top:10px;">
+        ¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a>
+    </p>
+</div>
+
+</body>
+</html>
